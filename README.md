@@ -1,12 +1,23 @@
-# Special Learns Institute — website
+# Special Learns Institute | Admissions, attendance and fees
 
-A production-quality marketing site for **Special Learns Institute**, a computer
-training institute at K-3, Mohan Garden, Uttam Nagar, New Delhi 110059.
+[Public course catalogue](https://special-learns-khaki.vercel.app) · [Express routes](server/app.js) · [Student storage](server/studentStore.js) · [Tests](tests)
 
-Built with React 18 + Vite, React Router, and a small Express API that receives
-enquiries.
+I built this React and Express application for a computer training institute in New Delhi. Prospective students can explore courses and submit an enquiry. Staff use a separate authenticated workspace for student records, attendance and fee collection.
 
----
+## Follow a workflow through the code
+
+| Workflow | Implementation |
+| --- | --- |
+| Receive an enquiry | [Input validation](server/validation.js), [storage](server/store.js) and [mail delivery](server/mailer.js) |
+| Enrol a student | The staff routes in [server/app.js](server/app.js) call the [student store](server/studentStore.js). |
+| Record attendance | Staff can submit a batch of entries and export attendance records. |
+| Collect fees | The administration interface records payments, generates PDF receipts and supports reminders. |
+
+The [Supabase schema](server/supabase-schema.sql) documents the database setup. Use fictional student details for local testing and demonstrations.
+
+## Verify changes
+
+Run `npm test` after installing dependencies. The [admin tests](tests/admin.test.mjs) and [enquiry tests](tests/enquiries.test.mjs) cover the two sides of the application. For a manual check, submit a sample enquiry, verify it in the staff view and confirm that signed-out visitors cannot open student records.
 
 ## Quick start
 
