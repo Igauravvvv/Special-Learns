@@ -4,6 +4,8 @@
 
 I built this React and Express application for a computer training institute in New Delhi. Prospective students can explore courses and submit an enquiry. Staff use a separate authenticated workspace for student records, attendance and fee collection.
 
+![Special Learns course catalogue](https://raw.githubusercontent.com/Igauravvvv/Igauravvvv/main/special-learns.png)
+
 ## Follow a workflow through the code
 
 | Workflow | Implementation |
